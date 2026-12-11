@@ -9,7 +9,7 @@
 
 ## 01 / About me
 
-<img align="right" src="./avatar-illustration.png" width="255" alt="Personal avatar illustration" />
+<img align="right" src="./avatar-illustration.png" width="200" alt="Personal avatar illustration" />
 
 I'm **Nguyễn Việt Trung**, a Software Engineering student at the **Posts and Telecommunications Institute of Technology (PTIT)**.
 
