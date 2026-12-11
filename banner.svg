@@ -1,24 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
-<title id="title">Welcome to Trung's GitHub</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+<title id="title">Nguyen Viet Trung — Developer Portfolio</title>
+<desc id="desc">Monochrome mountain landscape with a silver river and developer identity.</desc>
 <defs>
-<linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#777777"/><stop offset="1" stop-color="#202020"/></linearGradient>
-<linearGradient id="front" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#242424"/><stop offset="1" stop-color="#080808"/></linearGradient>
-<linearGradient id="river" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#8b8b8b"/><stop offset="1" stop-color="#c5c5c5"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#eee" stop-opacity=".16"/><stop offset="1" stop-color="#eee" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b0b0b"/><stop offset=".72" stop-color="#2c2c2c"/><stop offset="1" stop-color="#565656"/></linearGradient>
+ <linearGradient id="river" x2="0" y2="1"><stop stop-color="#a3a3a3"/><stop offset="1" stop-color="#e1e1e1"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#d6d6d6" stop-opacity=".18"/><stop offset="1" stop-color="#d6d6d6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade" x2="1" y2="0"><stop stop-color="#080808" stop-opacity=".85"/><stop offset=".67" stop-color="#080808" stop-opacity=".2"/><stop offset="1" stop-color="#080808" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
 </defs>
-<rect width="1200" height="390" fill="url(#sky)"/>
-<circle cx="951" cy="106" r="105" fill="url(#glow)"/><circle cx="951" cy="106" r="31" fill="#d0d0d0" opacity=".7"/>
-<path d="M0 241 Q78 215 129 191 T235 218 Q281 225 323 194 T409 196 Q464 225 520 226 Q571 201 640 218 T748 230 Q829 194 874 209 T960 221 Q1040 188 1092 203 T1200 217 V390 H0Z" fill="#484848"/>
-<path d="M0 252 Q108 171 174 222 T303 265 Q370 241 426 245 T546 259 Q624 213 692 242 T831 264 Q901 233 968 250 Q1065 260 1200 214 V390 H0Z" fill="#303030"/>
-<path d="M0 271 Q92 210 171 255 T365 292 Q457 270 548 286 Q628 259 701 270 T860 294 Q1032 278 1200 248 V390 H0Z" fill="url(#front)"/>
-<path d="M694 274 Q595 282 655 294 Q738 308 653 322 Q570 336 592 349 Q613 364 497 390 H731 Q675 368 722 351 Q779 328 700 314 Q651 305 708 293 Q738 283 694 274Z" fill="url(#river)" opacity=".9"/>
-<path d="M0 326 Q180 280 335 329 T480 390 H0Z" fill="#090909" opacity=".83"/>
-<path d="M1200 301 Q1075 287 965 331 T750 390 H1200Z" fill="#090909" opacity=".87"/>
-<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle" fill="#f5f5f5">
-<text x="600" y="76" font-size="15" letter-spacing="5">WELCOME TO</text>
-<text x="600" y="127" font-size="40" font-weight="700" letter-spacing="1">Trung's GitHub</text>
-<text x="600" y="162" font-size="16" letter-spacing="3" fill="#dedede">SOFTWARE ENGINEERING / FULL STACK</text>
-<text x="600" y="189" font-size="19" fill="#dedede">&lt;/&gt;</text>
+<rect width="1200" height="410" fill="url(#sky)"/>
+<rect width="1200" height="410" fill="url(#grid)"/>
+<circle cx="974" cy="120" r="145" fill="url(#moon)"/>
+<circle cx="974" cy="120" r="39" fill="#d7d7d7"/>
+<g fill="#d5d5d5" opacity=".55"><circle cx="811" cy="58" r="1.6"/><circle cx="1086" cy="71" r="1.2"/><circle cx="899" cy="88" r="1"/><circle cx="1138" cy="141" r="1.4"/><circle cx="1037" cy="35" r="1.2"/></g>
+<path d="M0 276L112 233 197 255 301 208 385 239 472 219 579 265 679 231 756 253 868 189 929 230 1007 206 1076 244 1200 185V410H0Z" fill="#494949"/>
+<path d="M0 290L120 251 224 288 325 253 402 283 517 251 621 289 709 254 795 295 917 239 1015 276 1114 238 1200 261V410H0Z" fill="#2e2e2e"/>
+<path d="M0 309L130 274 242 319 367 285 459 313 563 299 668 318 768 285 851 312 963 275 1044 308 1200 272V410H0Z" fill="#171717"/>
+<path d="M846 309Q809 317 827 326Q863 337 812 348Q736 365 779 378Q811 389 733 410H904Q861 392 888 379Q918 359 861 345Q824 336 854 327Q878 316 846 309Z" fill="url(#river)" opacity=".86"/>
+<path d="M0 337Q175 306 315 345T642 410H0ZM1200 319Q1056 321 977 359T934 410H1200Z" fill="#090909"/>
+<rect width="1200" height="410" fill="url(#fade)"/>
+<rect x="20" y="20" width="1160" height="370" rx="4" stroke="#777" stroke-opacity=".42" fill="none"/>
+<g font-family="Consolas, DejaVu Sans Mono, monospace">
+ <text x="55" y="59" font-size="15" fill="#bcbcbc" letter-spacing="3">VTRUNG77 / PORTFOLIO</text>
+ <text x="1145" y="59" text-anchor="end" font-size="15" fill="#bcbcbc" letter-spacing="2">01 — PROFILE</text>
+ <rect x="56" y="109" width="45" height="3" fill="#e5e5e5"/>
+ <text x="55" y="172" font-size="57" font-weight="700" fill="#f5f5f5" letter-spacing="-2">NGUYEN VIET TRUNG</text>
+ <text x="57" y="213" font-size="23" fill="#d0d0d0">Software Engineering Student</text>
+ <text x="57" y="247" font-size="16" fill="#b4b4b4" letter-spacing="2">BACKEND / FULL-STACK DEVELOPMENT</text>
+ <text x="57" y="357" font-size="16" fill="#bdbdbd">PTIT  /  BUILD. LEARN. ITERATE.</text>
+ <text x="1145" y="357" text-anchor="end" font-size="24" fill="#ddd">&lt;/&gt;</text>
 </g>
-<rect x=".5" y=".5" width="1199" height="389" fill="none" stroke="#555555"/>
 </svg>
