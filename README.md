@@ -3,8 +3,8 @@
   <img src="./banner.svg" width="100%" alt="Nguyen Viet Trung — Software Engineering Student, Backend and Full-stack Development" />
   <br/><br/>
   <a href="https://github.com/vtrung77?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="#03--selected-projects"><img src="https://img.shields.io/badge/SELECTED%20PROJECTS-454545?style=for-the-badge&logo=code&logoColor=white" alt="Selected projects" /></a>
-  <a href="#github-activity"><img src="https://img.shields.io/badge/ACTIVITY-242424?style=for-the-badge&logo=github&logoColor=white" alt="GitHub activity" /></a>
+  <a href="#03--selected-projects"><img src="https://img.shields.io/badge/SELECTED%20PROJECTS-454545?style=for-the-badge&logo=github&logoColor=white" alt="Selected projects" /></a>
+  <a href="#04--github-activity"><img src="https://img.shields.io/badge/ACTIVITY-242424?style=for-the-badge&logo=github&logoColor=white" alt="GitHub activity" /></a>
 </div>
 
 ## 01 / About me
@@ -94,8 +94,6 @@ I'm interested in backend engineering and full-stack web development, with a foc
 <p align="center"><a href="https://github.com/vtrung77?tab=repositories"><strong>View all repositories →</strong></a></p>
 
 ## 04 / GitHub activity
-
-<a id="github-activity"></a>
 
 <div align="center">
   <img width="100%" alt="GitHub contribution activity for vtrung77" src="https://github-readme-activity-graph.vercel.app/graph?username=vtrung77&amp;bg_color=101010&amp;color=d4d4d4&amp;line=bfbfbf&amp;point=ffffff&amp;area_color=777777&amp;hide_border=false&amp;border_color=404040&amp;area=true&amp;custom_title=Contribution%20Activity" />
