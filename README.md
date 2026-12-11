@@ -1,66 +1,61 @@
 <!-- 1. BANNER ĐẦU TRANG -->
 <div align="center">
-  <img src="URL_ANH_BANNER_CUA_BAN" alt="Header Banner" width="100%" />
+  <img src="./banner.svg" alt="Header Banner" width="100%" />
 </div>
 
 <br/>
 
 <!-- 2. NÚT LIÊN HỆ / MẠNG XÃ HỘI -->
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://github.com/vtrung77">
+    <img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://pinterest.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/PINTEREST-1D4ED8?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
-  </a>
-  <a href="mailto:your_email@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <!-- Add verified LinkedIn, Pinterest and email links here. -->
 </div>
 
 <br/>
 
 <!-- 3. MỤC TECHNOLOGIES -->
-<h3 align="center">🎯 Technologies</h3>
+<h3 align="center">◈ Technologies</h3>
 
 <div align="center">
   <!-- Hàng 1 -->
-  <img src="https://img.shields.io/badge/LINUX-1D4ED8?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/GIT-1E40AF?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GITHUB-1E3A8A?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-2563EB?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JAVA-1D4ED8?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SPRING_BOOT-1E40AF?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINUX-181818?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GIT-303030?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-202020?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-242424?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVA-181818?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/SPRING%20BOOT-303030?style=for-the-badge&logo=springboot&logoColor=white" />
   <br/>
   <!-- Hàng 2 -->
-  <img src="https://img.shields.io/badge/JAVASCRIPT-2563EB?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/NODE.JS-1D4ED8?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/POSTGRESQL-1E40AF?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MYSQL-1E3A8A?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-3B82F6?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-60A5FA?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-242424?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/NODE.JS-181818?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-303030?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MYSQL-202020?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-383838?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-454545?style=for-the-badge&logo=css3&logoColor=white" />
   <br/>
   <!-- Hàng 3 -->
-  <img src="https://img.shields.io/badge/REACT-38BDF8?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/ANGULAR-2563EB?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/FIGMA-60A5FA?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/NOTION-1E40AF?style=for-the-badge&logo=notion&logoColor=white" />
-  <img src="https://img.shields.io/badge/CLAUDE-93C5FD?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/REACT-303030?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/ANGULAR-242424?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/FIGMA-454545?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/NOTION-303030?style=for-the-badge&logo=notion&logoColor=white" />
+  <img src="https://img.shields.io/badge/CLAUDE-454545?style=for-the-badge&logo=anthropic&logoColor=white" />
 </div>
 
 <br/>
 
 <!-- 4. MỤC STATISTICS (CONTRIBUTION GRAPH) -->
-<h3 align="center">🎯 Statistics</h3>
+<h3 align="center">◈ Statistics</h3>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vtrung77&bg_color=101010&color=d4d4d4&line=bfbfbf&point=ffffff&area_color=777777&hide_border=false&border_color=404040&area=true&custom_title=vtrung77%20Contribution%20Graph" width="100%" alt="Activity Graph" />
 </div>
 
 <br/>
 
 <!-- 5. MỤC ABOUT ME (CHIA CỘT BẰNG THẺ TABLE) -->
-<h3 align="center">🎯 About Me</h3>
+<h3 align="center">◈ About Me</h3>
 
 <table border="0" align="center">
   <tr>
@@ -78,12 +73,12 @@
 <br/>
 
 <!-- 6. MỤC HOBBIES & GOALS -->
-<h3 align="center">🎯 Hobbies & Goals</h3>
+<h3 align="center">◈ Hobbies & Goals</h3>
 
 <div align="center">
   <p>Software Engineering student at Posts and Telecommunications Institute of Technology.</p>
   <p><i>"A man without studies is an incomplete being"</i> — <b>Simón Bolívar</b></p>
-  <p>🎮 <b>Main Breach</b> 🛡️</p>
+  <p><b>Main Breach</b></p>
   <br/>
   <!-- Ảnh sticker/GIF góc dưới (ví dụ Pokemon Blastoise) -->
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/9.gif" width="100px" alt="Pokemon" />
