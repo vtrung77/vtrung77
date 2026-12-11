@@ -103,7 +103,7 @@ I'm interested in backend engineering and full-stack web development, with a foc
 
 ## 05 / Beyond code
 
-<img align="right" width="78" alt="Blastoise" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/9.gif" />
+<img src="./gamepad-monochrome.svg" width="112" alt="Monochrome gamepad" />
 
 Outside programming, I enjoy gaming. **Main Breach.**
 
