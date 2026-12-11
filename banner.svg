@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
+<title id="title">Welcome to Trung's GitHub</title>
+<defs>
+<linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#777777"/><stop offset="1" stop-color="#202020"/></linearGradient>
+<linearGradient id="front" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#242424"/><stop offset="1" stop-color="#080808"/></linearGradient>
+<linearGradient id="river" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#8b8b8b"/><stop offset="1" stop-color="#c5c5c5"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#eee" stop-opacity=".16"/><stop offset="1" stop-color="#eee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="390" fill="url(#sky)"/>
+<circle cx="951" cy="106" r="105" fill="url(#glow)"/><circle cx="951" cy="106" r="31" fill="#d0d0d0" opacity=".7"/>
+<path d="M0 241 Q78 215 129 191 T235 218 Q281 225 323 194 T409 196 Q464 225 520 226 Q571 201 640 218 T748 230 Q829 194 874 209 T960 221 Q1040 188 1092 203 T1200 217 V390 H0Z" fill="#484848"/>
+<path d="M0 252 Q108 171 174 222 T303 265 Q370 241 426 245 T546 259 Q624 213 692 242 T831 264 Q901 233 968 250 Q1065 260 1200 214 V390 H0Z" fill="#303030"/>
+<path d="M0 271 Q92 210 171 255 T365 292 Q457 270 548 286 Q628 259 701 270 T860 294 Q1032 278 1200 248 V390 H0Z" fill="url(#front)"/>
+<path d="M694 274 Q595 282 655 294 Q738 308 653 322 Q570 336 592 349 Q613 364 497 390 H731 Q675 368 722 351 Q779 328 700 314 Q651 305 708 293 Q738 283 694 274Z" fill="url(#river)" opacity=".9"/>
+<path d="M0 326 Q180 280 335 329 T480 390 H0Z" fill="#090909" opacity=".83"/>
+<path d="M1200 301 Q1075 287 965 331 T750 390 H1200Z" fill="#090909" opacity=".87"/>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle" fill="#f5f5f5">
+<text x="600" y="76" font-size="15" letter-spacing="5">WELCOME TO</text>
+<text x="600" y="127" font-size="40" font-weight="700" letter-spacing="1">Trung's GitHub</text>
+<text x="600" y="162" font-size="16" letter-spacing="3" fill="#dedede">SOFTWARE ENGINEERING / FULL STACK</text>
+<text x="600" y="189" font-size="19" fill="#dedede">&lt;/&gt;</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="389" fill="none" stroke="#555555"/>
+</svg>
